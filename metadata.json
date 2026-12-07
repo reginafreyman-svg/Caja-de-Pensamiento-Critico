@@ -1,0 +1,8 @@
+{
+  "name": "Pensamiento crítico StoryQ",
+  "description": "Proyecto interactivo de filosofía e inteligencia artificial para examinar lo que lees, escuchas o compartes. Adoptar pero cambiar a un estilo persona",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
